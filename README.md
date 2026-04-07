@@ -71,7 +71,6 @@
 | [PowerTOP](https://github.com/fenrus75/powertop) | Power consumption per device | sysfs, tracepoints | Intel-developed; diagnoses power issues |
 | [turbostat](https://www.kernel.org/doc/html/latest/admin-guide/pm/turbostat.html) | CPU frequency, C-states, power, temperature | MSR, cpuid | Part of `linux-tools`; reads MSRs directly |
 | [thermald](https://github.com/intel/thermal_daemon) | Thermal zones, cooling devices | sysfs `thermal/` | Intel thermal management daemon; prevents throttling |
-| [acpi](https://github.com/anthony Wong/acpi) | Battery, thermal, ACPI events | `/proc/acpi`, sysfs | Shows battery state and thermal zone info |
 | [radeontop](https://github.com/clbr/radeontop) | GPU utilization, VRAM, bus | `/sys/class/drm/` | AMD GPU monitoring |
 | [intel_gpu_top](https://gitlab.freedesktop.org/drm/igt-gpu-tools) | Intel GPU engines, frequency, power | perf, sysfs | Part of `igt-gpu-tools` |
 | [nvidia-smi](https://developer.nvidia.com/nvidia-system-management-interface) | GPU temp, utilization, memory, power | NVML | NVIDIA proprietary; part of driver package |
